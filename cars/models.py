@@ -8,3 +8,7 @@ class Car(models.Model):
     factory_year = models.IntegerField(blank=True, null=True)
     model_year = models.IntegerField(blank=True, null=True)
     value = models.FloatField(blank=True, null=True)
+
+    #retorna o nome do modelo do carro
+    def __str__(self):
+        return self.model
